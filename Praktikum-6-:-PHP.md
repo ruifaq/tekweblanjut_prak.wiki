@@ -2,10 +2,10 @@
 ***
 
 **Latihan Module 4**
-1. Pada Latihan no. 1 hal pertama yang kita kerjakan adalah membuat form input HTML, yang mana kode HTML untuk menampilkan form dibawah ini, dengan action merujuk ke file biodata.php dengan method POST. form input HTMLnya seperti gambar berikut :
+1. Pada Latihan no. 1 hal pertama yang kita kerjakan adalah membuat form input HTML, yang mana kode HTML untuk menampilkan form dibawah ini, dengan action merujuk ke file latihan1(tampilan).php dengan method POST. form input HTMLnya seperti gambar berikut :
 ![1](https://user-images.githubusercontent.com/62318423/84151981-4650cd80-aa8e-11ea-978e-006d96c4d8fb.png)
  
-2. Selanjutnya adalah penanganan input di PHP, PHP dapat menangani variabel input melalui dua macam environment variabel yaitu $_GET dan $_POST. $_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilkan di file action. 2. Pemanggilan Method GET Menggunakan $_GET. Fungsinya sama dengan $_POST, yaitu membuat data agar bisa ditampilkan dalam file action (file tujuan). Kali ini kita akan menggunakan variabel $_POST, kode PHP-nya sebagai berikut :
+2. Selanjutnya adalah penanganan input di PHP, PHP dapat menangani variabel input melalui dua macam environment variabel yaitu $_GET dan $_POST. $_POST berfungsi untuk memanggil data yang telah diinputkan agar bisa ditampilkan di file action. Pemanggilan Method GET Menggunakan $_GET. Fungsinya sama dengan $_POST, yaitu membuat data agar bisa ditampilkan dalam file action (file tujuan). Kali ini kita akan menggunakan variabel $_POST, kode PHP-nya sebagai berikut :
 ![2](https://user-images.githubusercontent.com/62318423/84151994-4c46ae80-aa8e-11ea-921c-d8be3d57ce56.png)
  
 3. Kemudian jika kedua file tersebut selesai kita simpan dengan ekstensi file HTML dan PHP. Disini saya akan menggunakan localhost untuk pengoperasian file tersebut, karena jika langsung run program melalui notepad++, filenya akan eror atau tidak bekerja. Pertama menuju ke htdocs (D:\xampp\htdocs) lokasinya akan berbeda tergantung tempat instalisasi XAMPP. Setelah itu buat folder dengan nama LatihanPHP dan simpan file tersebut difolder tersebut. 
