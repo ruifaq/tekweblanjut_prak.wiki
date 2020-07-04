@@ -85,7 +85,7 @@ Kali ini kita akan membuat form login beserta validasinya dengan menggunakan Cod
 
 42. Tampilan dibawah adalah hasil dari program yang kita buat tadi, dimana ketika user berhasil registrasi maka akan ada pemberitahuan/alert bahwa registrasi berhasil. Untuk alert tersebut juga bisa kita close nantinya.
 
-43. Kemudian untuk mengetahui apakah data yang kita isi pada form register masuk ke database, bisa kita cek melalui phpMyAdmin. Terlihat dua data user telah berhasil masuk ke dalam database dan untuk passwordnya sudah terenkripsi seperti yang dijelaskan pada langhkah no. 38. 
+43. Kemudian untuk mengetahui apakah data yang kita isi pada form register masuk ke database, bisa kita cek melalui phpMyAdmin. Terlihat dua data user telah berhasil masuk ke dalam database dan untuk passwordnya sudah terenkripsi seperti yang dijelaskan pada langhkah no. 40. 
 
 44. Tahap terakhir kita akan focus pada bagian login, cara kerjanya adalah Ketika user memasukkan email dan password, system akan melakukan pengecekkan ke dalam database. Jika email/password benar atau terdapat pada data maka akan langsung masuk ke dalam laman home, tetapi jika user salah memasukkan email/password atau bahkan belom terdaftar maka akan keluar alert tidak bisa login. Disini kita akan menggunakan script yang hamper sama seperti register, dimana salah satunya adalah penggunaan flash data. Pertama kita buat method baru yaitu login dan ada, method login berfungsi sebagai pengirim pesan/message kepada user apakah dia dapat login atau tidak dan mengarahkan ke laman yang dituju. Kemudian ada method ada, method ada digunakan untuk melakukan pengecekkan ke database apakah email/password yang dimaksud ada atau tidak. Jadi email/password  method ada  method login untuk mengambil keputusan.
 
@@ -94,3 +94,6 @@ Kali ini kita akan membuat form login beserta validasinya dengan menggunakan Cod
 46. Tahap percobaan, ini adalah Ketika kita memasukkan email dengan password yang salah ataupun sebaliknya. 
 
 47. Dan ini adalah hasil dari Ketika kita memasukkan email dan password secara benar, dan kita akan diarahkan menuju ke laman home. Pada laman home disini kita dibuat pop up pembertitahuan bahwa login berhasil dilakukan. Terdapat dua button yaitu lanjut dan logout, lanjut akan mengarahkan kita ke tahap selanjutnya dan logout akan mengarahkan kita Kembali ke laman login.
+
+
+***
