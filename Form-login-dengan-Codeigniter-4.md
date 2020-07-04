@@ -96,24 +96,34 @@ Kali ini kita akan membuat form login beserta validasinya dengan menggunakan Cod
 ![30](https://user-images.githubusercontent.com/62318423/86503317-27b4cc80-bdd7-11ea-9e7f-34de84b2465e.png)
 
 32. Dan kita coba Kembali untuk menjalankan program tersebut dan hasilnya sebagai berikut, terlihat sudah terdapat logo yang baru kita tambahkan dan css/js sudah terpanggil dengan baik. Pada bagian login kita hanya membuat 2 field yang harus diisi yaitu email dan password.
+![31](https://user-images.githubusercontent.com/62318423/86503539-4025e680-bdd9-11ea-922c-7ebee7ab6c89.png)
 
 33. Tahap selanjutnya kita akan membuat tampilan pada register, pertama masuk ke dalam folder public --> template --> pages --> dan pilih file auth-register.html. Untuk bagian kodenya kita copy, tetapi hanya bagian body saja, karena untuk header dan footernya sudah kita buat pada folder template sebelumnya yang digunakan oleh login juga.
+![32](https://user-images.githubusercontent.com/62318423/86503541-42884080-bdd9-11ea-9877-1e40ea97b7fc.png)
 
 34. Dan ini adalah tampilan dari laman register tersebut. Pada laman register kita membuat 5 field dan 1 checkbox yaitu Nama depan, Nama Belakang, Email, Password, Ulangi Password, dan Checkbox : persetujuan.
+![33](https://user-images.githubusercontent.com/62318423/86503542-44520400-bdd9-11ea-833b-9cfb3ec653a4.png)
 
 35. Kemudian kita Kembali ke bagian login, khususnya bagian buat akun  baru yang nantinya akan mengarahkan user ke laman register. Pertama pada href kita tujukan ke controller User dan method register dengan kode <?= base_url('user/register') ?>. 
+![34](https://user-images.githubusercontent.com/62318423/86503543-461bc780-bdd9-11ea-8e8e-48250ee3d424.png)
 
 36. Kembali ke Controllers, dalam file User.php kita akan membuat method baru dengan nama register. Untuk kodenya kita copy saja dari method index, lalu ganti title dan tampil menjadi register. 
+![35](https://user-images.githubusercontent.com/62318423/86503526-32706100-bdd9-11ea-9f44-e2df1df1fe6d.png)
 
 37. Jadi untuk alurnya adalah Ketika user belum terdaftar, maka dia harus daftar terlebih dahulu dengan cara membuat akun baru. Ketika user klik buat akun secara otomatis laman akan berpindah dari login --> register.
+![36](https://user-images.githubusercontent.com/62318423/86503528-356b5180-bdd9-11ea-93fb-9d5d9c73eea1.png)
 
 38. Disini kita telah selesai membuat tampilan untuk login dan register, tahap selanjutnya adalah kita akan membuat action untuk kedua laman tersebut. Pertama kita akan membuat untuk register terlebih dahulu, masuk ke dalam file register.php dan pada untuk form action kita ganti menjadi  <form action="<?= site_url('user/regis') ?>" method="POST">. Untuk method yang digunakan adalah regis. 
+![37](https://user-images.githubusercontent.com/62318423/86503531-39976f00-bdd9-11ea-92e8-241758d87594.png)
 
 39. Sebelum membuat method regis, kita menuju ke folder Models terlebih dahulu dan buat sebuah file dengan nama Login_User.php. Fungsi dari model tersebut adalah sebagai pencetak data yang kita inputkan nantinya dari laman register --> masuk ke dalam database. Dapat dilihat dari class yang kita buat, dimana tabel yang dituju adalah tabel login, primarykey = id, serta kolom lainnya yaitu namadpn, namablkng, email, dan password. Pada bagian ini sifatnya case sensitive, dimana jika penamaannya tidak sesuai dengan input id yang ada di register maka data tidak akan terbaca/tercetak kedalam database.
+![38](https://user-images.githubusercontent.com/62318423/86503535-3b613280-bdd9-11ea-8696-a577e1d96efa.png)
 
 40. Kemudian masuk ke dalam Controllers dan buka file User.php. Lalu kita akan membuat method regis, agar nantinya form yang terdapat pada laman register dapat berfungsi. Jangan lupa untuk import model yang sudah kita buat pada bagian atas line di User.php. Pada kode tersebut ringkasnya adalah kita membuat variabel baru dari model(login_user) dan metode yang digunakan adalah POST, untuk password kita menggunakan salah satu fungsi php yaitu password_hash, fungsinya adalah membuat password yang kita inputkan dari register --> database akan berubah menjadi terenkripsi, tujuannya yaitu melindungi password yang kita buat. Untuk insert post digunakan untuk memasukkan semua data yang kita masukkan pada form register. Setelah user melakukan registrasi kita arahkan mereka Kembali ke laman login dengan menggunakan return redirect --> user(login). Dan terakhir kita akan membuat pemberitahuan jika user telah berhasil login yaitu dengan mengguankan flash data, flash data akan muncul seperti alert atau pop up tergantung kita nantinya ingin membuat seperti apa. Pertama buat variabel $session dan flash data : setFlashdata(‘message’,’Selamat registrasi berhasil‼!’);. 
+![39](https://user-images.githubusercontent.com/62318423/86503536-3d2af600-bdd9-11ea-8a7a-368ae63e7b99.png)
 
 41. Masih seputar flash data, disini kita akan memanggil/memunculkan message dari flash data Ketika berhasil registrasi. Untuk penempatan flash data kita tempatkan di atas form/field login, pertama kita buat logic if dan kita buat panggil session, lalu get message untuk mengambil pesan (Ketika berhasil registrasi). Untuk model flash data, disini kita akan menggunakan bootstrap alert.
+![40](https://user-images.githubusercontent.com/62318423/86503538-3e5c2300-bdd9-11ea-8f87-f9af47b71fd8.png)
 
 42. Tampilan dibawah adalah hasil dari program yang kita buat tadi, dimana ketika user berhasil registrasi maka akan ada pemberitahuan/alert bahwa registrasi berhasil. Untuk alert tersebut juga bisa kita close nantinya.
 
