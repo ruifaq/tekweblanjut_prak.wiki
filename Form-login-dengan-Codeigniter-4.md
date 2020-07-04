@@ -65,24 +65,35 @@ Kali ini kita akan membuat form login beserta validasinya dengan menggunakan Cod
 ![20](https://user-images.githubusercontent.com/62318423/86503228-23d47a80-bdd6-11ea-9cc9-1b55995cf55c.png)
 
 22. Pertama adalah header. Kita cut kode header pada login.php dan pastekan di file header.php yang ada di folder template.
+![21](https://user-images.githubusercontent.com/62318423/86503318-284d6300-bdd7-11ea-9edf-351748591e94.png)
 
 23. Kedua adalah footer. Kita cut kode footer pada login.php dan pastekan di file footer.php yang ada di folder template.
+![22](https://user-images.githubusercontent.com/62318423/86503319-2aafbd00-bdd7-11ea-93aa-d0a59da4bd45.png)
 
 24. Kemudian kita masuk ke folder Controllers dan buat file baru dengan nama User.php.
+![23](https://user-images.githubusercontent.com/62318423/86503321-2be0ea00-bdd7-11ea-8ddf-98d3234ee159.png)
 
 25. Selanjutnya kita masuk ke file content.php. content.php akan digunakan sebagai memanggil tampilan dari User.php. Disini kita akan membuat variabel dengan nama $tampil(bebas) dan penamaannya harus sama seperti yang ada di Controllers/User.php.
+![24](https://user-images.githubusercontent.com/62318423/86503323-2d121700-bdd7-11ea-9faf-a7312ccad4aa.png)
 
 26. Setelah itu masuk ke file wrapper.php, kode tersebut digunakan untuk memanggil/menampilkan ketiga resources tersebut.
+![25](https://user-images.githubusercontent.com/62318423/86503325-2e434400-bdd7-11ea-8d2d-acdee47391c2.png)
 
 27. Masuk Kembali ke file User.php dan buat class baru dengan nama class User. Lalu kita buat juga function index, yang didalamnya ada title(Form Login) dan memanggil variable tampil, yang mana nantinya variabel tersebut akan menampilkan halaman login. Dan terakhir untuk mengeksekusi/menampilkan perintah tersebut kita gunakan echo view('template/wrapper', $data);, $data digunakan untuk mengirimkan data(title dan tampil) ke dalam wrapper tersebut.
+![26](https://user-images.githubusercontent.com/62318423/86503308-208dbe80-bdd7-11ea-838d-19e1628a1ff7.png)
 
 28. Kemudian kita akan mencoba menjalankan program tersebut dengan localhost. Jika tampilannya seperti ini maka dapat dikatakan sudah berhasil, tetapi kita belom me route css bootstrap yang digunakan.
+![27](https://user-images.githubusercontent.com/62318423/86503310-22f01880-bdd7-11ea-83fb-a51f26266351.png)
 
 29. Selanjutnya kita akan me route css, yang akan digunakan pada form login tersebut. Pertama masuk ke file header,php, pada bagian <title> kita ganti menjadi <? $title ?> tujuannya adalah memanggil nama title yang ada pada User.php dengan nama ‘Form Login’. lalu pada template CSS, bagian href kita ganti kodenya menjadi <?= base_url('template') ?> yang mana ditujukan ke folder public --> template --> assets --> yang mana tempat berada folder css dan teman -temannya.
+![28a](https://user-images.githubusercontent.com/62318423/86503313-24214580-bdd7-11ea-8fff-e1c3b30d509e.png)
+![28b](https://user-images.githubusercontent.com/62318423/86503314-25527280-bdd7-11ea-9ff6-05e31b0eea55.png)
 
 30. Sama seperti di header, bagian footer khususnya di bagian JavaScript kita ganti kodenya menjadi <?= base_url('template') ?>.
+![29](https://user-images.githubusercontent.com/62318423/86503316-25eb0900-bdd7-11ea-841f-b77338faafa2.png)
 
 31. Kemudian untuk logonya, pertama kita masuk ke dalam folder assets dan buat folder baru dengan nama img. Lalu dalam folder tersebut tambahkan foto/logo yang ingin kita pakai dan pada pemanggilannya nanti namanya harus sesuai agar foto/logo dapat terpanggil dengan baik.
+![30](https://user-images.githubusercontent.com/62318423/86503317-27b4cc80-bdd7-11ea-9e7f-34de84b2465e.png)
 
 32. Dan kita coba Kembali untuk menjalankan program tersebut dan hasilnya sebagai berikut, terlihat sudah terdapat logo yang baru kita tambahkan dan css/js sudah terpanggil dengan baik. Pada bagian login kita hanya membuat 2 field yang harus diisi yaitu email dan password.
 
