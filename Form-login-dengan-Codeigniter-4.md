@@ -2,26 +2,37 @@
 ***
 Kali ini kita akan membuat form login beserta validasinya dengan menggunakan Codeigniter 4 + Bootstrap 4. Untuk instalisasi CI 4 kita memilih melalui composer, setelah mendownload software composer kita install seperti biasa dan pilih versi PHP yang ada di laptop/computer kita. Setelah selesai berikut Langkah – langkahnya :
 1. Pertama mencek apakah composer berhasil terinstall di pc kita dengan cara masuk ke cmd dengan mode admin. Kemudian masuk ke dalam folder xampp  php  masukkan perintah composer – v.
+![1](https://user-images.githubusercontent.com/62318423/86503151-5336b780-bdd5-11ea-875e-e3fdfd2ffbe1.png)
 
 2. Selanjutnya kita cek versi PHP di pc kita, karena syarat untuk menggunakan CI 4 adalah PHP versi 7. Kita masukkan perintah php -v.
+![2](https://user-images.githubusercontent.com/62318423/86503152-55007b00-bdd5-11ea-93e4-e4edfe63da20.png)
 
 3. Karena semua syarat sudah terpenuhi, sekarang kita lanjutkan dengan instalisasi framework CI 4.  Pertama kita Kembali ke xampp dan masuk ke folder htdocs, lalu masukkan perintah composer create-project codeigniter4/appstarter ci-project --no-dev. Perintah tersebut digunakan untuk menginstal Codeigniter 4 melalui composer, jika hasilnya seperti gambar dibawah maka instalisasi berhasil.
+![3](https://user-images.githubusercontent.com/62318423/86503153-56ca3e80-bdd5-11ea-8e92-709de828fef9.png)
 
 4. Masuk ke folder ci-project, ci-project adalah nama untuk folder projek yang kita buat dilangkah sebelumnya, tetapi nanti kita akan ubah menjadi form-login. Setelah masuk ke dalam folder projek, kita melakukan update pada folder projek/framework CI 4 tersebut dengan perintah composer update --no-dev.
+![4](https://user-images.githubusercontent.com/62318423/86503155-59c52f00-bdd5-11ea-8e62-42460660340e.png)
 
 5. Instalisasi framework CI 4 berhasil dan sekarang masukkan perintah php spark serve. Perintah tersebut berfungsi untuk memastikan bahwa framework berhasil diinstal dengan benar.
+![5](https://user-images.githubusercontent.com/62318423/86503158-5b8ef280-bdd5-11ea-8798-c1664328a324.png)
 
 6. kemudian kita buka localhost pada browser, dengan alamat http://localhost:8080. Jika hasilnya seperti gambar dibawah, maka framework berhasil terinstall.
+![6](https://user-images.githubusercontent.com/62318423/86503138-45813200-bdd5-11ea-8387-8b6ada165a55.png)
 
 7. Selanjutnya kita buka folder projek tersebut dengan kode editor, disini saya menggunakan Visual Studio Code.
+![7](https://user-images.githubusercontent.com/62318423/86503141-487c2280-bdd5-11ea-888d-b0fdd92484ca.png)
 
 8. Karena kita akan menggunakan template bootstrap, maka kita download terlebih dahulu resourcenya.
+![8](https://user-images.githubusercontent.com/62318423/86503144-4a45e600-bdd5-11ea-925f-36c928d69100.png)
 
 9. Setelah didownload, ektrak filenya dan copy seluruh folder tersebut.
+![9a](https://user-images.githubusercontent.com/62318423/86503145-4d40d680-bdd5-11ea-95b0-8193b2476c09.png)
 
 10. Selanjutnya masuk ke dalam folder projek  public  buat folder baru dengan nama template dan paste folder sebelumnya disana.
+![9b](https://user-images.githubusercontent.com/62318423/86503149-4e720380-bdd5-11ea-917b-e11422b4575f.png)
 
 11. Masuk ke dalam phpMyAdmin dan buat database baru dengan nama “user”. Database tersebut akan kita pakai untuk validasi user saat login nantinya.
+![10](https://user-images.githubusercontent.com/62318423/86503150-4fa33080-bdd5-11ea-873f-597e7a27f18f.png)
 
 12. Kemudian membuat tabel baru dengan nama login dan strukturnya terdapat id(PK), namadpn, namablkng, email, dan password.
 
