@@ -126,16 +126,22 @@ Kali ini kita akan membuat form login beserta validasinya dengan menggunakan Cod
 ![40](https://user-images.githubusercontent.com/62318423/86503538-3e5c2300-bdd9-11ea-8f87-f9af47b71fd8.png)
 
 42. Tampilan dibawah adalah hasil dari program yang kita buat tadi, dimana ketika user berhasil registrasi maka akan ada pemberitahuan/alert bahwa registrasi berhasil. Untuk alert tersebut juga bisa kita close nantinya.
+![41](https://user-images.githubusercontent.com/62318423/86503659-5bddbc80-bdda-11ea-81d8-8f5398246f21.png)
 
 43. Kemudian untuk mengetahui apakah data yang kita isi pada form register masuk ke database, bisa kita cek melalui phpMyAdmin. Terlihat dua data user telah berhasil masuk ke dalam database dan untuk passwordnya sudah terenkripsi seperti yang dijelaskan pada langhkah no. 40. 
+![42](https://user-images.githubusercontent.com/62318423/86503660-5d0ee980-bdda-11ea-9027-41bff675adb2.png)
 
 44. Tahap terakhir kita akan focus pada bagian login, cara kerjanya adalah Ketika user memasukkan email dan password, system akan melakukan pengecekkan ke dalam database. Jika email/password benar atau terdapat pada data maka akan langsung masuk ke dalam laman home, tetapi jika user salah memasukkan email/password atau bahkan belom terdaftar maka akan keluar alert tidak bisa login. Disini kita akan menggunakan script yang hamper sama seperti register, dimana salah satunya adalah penggunaan flash data. Pertama kita buat method baru yaitu login dan ada, method login berfungsi sebagai pengirim pesan/message kepada user apakah dia dapat login atau tidak dan mengarahkan ke laman yang dituju. Kemudian ada method ada, method ada digunakan untuk melakukan pengecekkan ke database apakah email/password yang dimaksud ada atau tidak. Jadi email/password --> method ada --> method login untuk mengambil keputusan.
+![43](https://user-images.githubusercontent.com/62318423/86503661-5f714380-bdda-11ea-9c7a-51489be3cab1.png)
 
 45. Pada login scriptnya sama seperti register sebelumnya, hanya saya pesan yang diambil berbeda.
+![44](https://user-images.githubusercontent.com/62318423/86503653-55e7db80-bdda-11ea-8fe8-358498537657.png)
 
 46. Tahap percobaan, ini adalah Ketika kita memasukkan email dengan password yang salah ataupun sebaliknya. 
+![45](https://user-images.githubusercontent.com/62318423/86503655-57b19f00-bdda-11ea-8a1e-9e665ecd691a.png)
 
 47. Dan ini adalah hasil dari Ketika kita memasukkan email dan password secara benar, dan kita akan diarahkan menuju ke laman home. Pada laman home disini kita dibuat pop up pembertitahuan bahwa login berhasil dilakukan. Terdapat dua button yaitu lanjut dan logout, lanjut akan mengarahkan kita ke tahap selanjutnya dan logout akan mengarahkan kita Kembali ke laman login.
+![46](https://user-images.githubusercontent.com/62318423/86503658-597b6280-bdda-11ea-8640-7b657a71e9dc.png)
 
 
 ***
