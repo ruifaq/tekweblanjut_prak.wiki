@@ -28,31 +28,41 @@ Kali ini kita akan membuat form login beserta validasinya dengan menggunakan Cod
 9. Setelah didownload, ektrak filenya dan copy seluruh folder tersebut.
 ![9a](https://user-images.githubusercontent.com/62318423/86503145-4d40d680-bdd5-11ea-95b0-8193b2476c09.png)
 
-10. Selanjutnya masuk ke dalam folder projek  public  buat folder baru dengan nama template dan paste folder sebelumnya disana.
+10. Selanjutnya masuk ke dalam folder projek --> public --> buat folder baru dengan nama template dan paste folder sebelumnya disana.
 ![9b](https://user-images.githubusercontent.com/62318423/86503149-4e720380-bdd5-11ea-917b-e11422b4575f.png)
 
 11. Masuk ke dalam phpMyAdmin dan buat database baru dengan nama “user”. Database tersebut akan kita pakai untuk validasi user saat login nantinya.
 ![10](https://user-images.githubusercontent.com/62318423/86503150-4fa33080-bdd5-11ea-873f-597e7a27f18f.png)
 
 12. Kemudian membuat tabel baru dengan nama login dan strukturnya terdapat id(PK), namadpn, namablkng, email, dan password.
+![11](https://user-images.githubusercontent.com/62318423/86503229-2636d480-bdd6-11ea-83f0-99d5242c72d7.png)
 
-13. Kembali ke VSC kita akan melakukan konfigurasi, masuk ke folder app  App.php  pada baseURL kita ganti dengan http://localhost/form-login/public/, url tersebut adalah alamat url localhost kita yang ada/terlihat di Langkah no. 6 dan untuk indexPage kita hapus saja.
+13. Kembali ke VSC kita akan melakukan konfigurasi, masuk ke folder app --> App.php --> pada baseURL kita ganti dengan http://localhost/form-login/public/, url tersebut adalah alamat url localhost kita yang ada/terlihat di Langkah no. 6 dan untuk indexPage kita hapus saja.
+![12](https://user-images.githubusercontent.com/62318423/86503231-28992e80-bdd6-11ea-92b1-8a0c819a1606.png)
 
 14. Selanjutnya kita akan konfigurasi database yang kita telah buat sebelumnya. Pilih public default, untuk username kita ganti dengan ‘root’ dan database kita isi dengan database sebelumnya yaitu ‘user’.
+![13](https://user-images.githubusercontent.com/62318423/86503232-2a62f200-bdd6-11ea-9266-0a7a4558b7fd.png)
 
 15. Setelah itu masuk ke file Routes.php, pada bagian setDefaultController dan routes->get kita ganti menjadi User, karena User akan menjadi laman pertama yang keluar saat program tersebut di eksekusi.
+![14](https://user-images.githubusercontent.com/62318423/86503234-2c2cb580-bdd6-11ea-8e8c-c00c637d4f13.png)
 
 16. Kemudian pilih file env dan rename menjadi .env. Lalu pada line 17 kita ganti menjadi CI_ENVIRONMENT = development.
+![15](https://user-images.githubusercontent.com/62318423/86503215-19b27c00-bdd6-11ea-90d4-2e025155fe22.png)
 
 17. Masih di .env, pada line 52 – 56 kita ganti menjadi seperti gambar dibawah.
+![16](https://user-images.githubusercontent.com/62318423/86503218-1c14d600-bdd6-11ea-8983-818c4a1c7bb3.png)
 
 18. Selanjutnya masuk ke folder view, tambahkan folder baru dengan nama template dan dalam folder tersebut kita buat file baru antara lain content.php, footer.php, header.php, dan wrapper.php. semua file da,a folder template tersebut akan kita gunakan sebagai resources UI/tampilan login kita nanti.
+![17](https://user-images.githubusercontent.com/62318423/86503223-1f0fc680-bdd6-11ea-993d-c3c423e70b6f.png)
 
 19. Kemudian dalam folder template kita olah file baru dengan nama login.php dan register.php, kedua file tersebut akan menjadi UI/tampilan bagi user nantinya.
+![18](https://user-images.githubusercontent.com/62318423/86503224-2040f380-bdd6-11ea-9731-dfdbeae8561e.png)
 
-20. Setelah itu kita akan membuat tampilan login terlebih dahulu, untuk kodenya bisa kita ambil dari template bootstrap sebelumnya. Caranya masuk ke folder public  pages  pilih file auth-login.html, copy semua kodenya.
+20. Setelah itu kita akan membuat tampilan login terlebih dahulu, untuk kodenya bisa kita ambil dari template bootstrap sebelumnya. Caranya masuk ke folder public --> pages --> pilih file auth-login.html, copy semua kodenya.
+![19](https://user-images.githubusercontent.com/62318423/86503226-21722080-bdd6-11ea-92f3-d8515ec6b45e.png)
 
 21. Kembali ke file login.php dan paste kodenya. Lalu kode tersebut akan kita bagi menjadi 3 bagian yaitu header, login(isi), dan footer. 
+![20](https://user-images.githubusercontent.com/62318423/86503228-23d47a80-bdd6-11ea-9cc9-1b55995cf55c.png)
 
 22. Pertama adalah header. Kita cut kode header pada login.php dan pastekan di file header.php yang ada di folder template.
 
@@ -68,7 +78,7 @@ Kali ini kita akan membuat form login beserta validasinya dengan menggunakan Cod
 
 28. Kemudian kita akan mencoba menjalankan program tersebut dengan localhost. Jika tampilannya seperti ini maka dapat dikatakan sudah berhasil, tetapi kita belom me route css bootstrap yang digunakan.
 
-29. Selanjutnya kita akan me route css, yang akan digunakan pada form login tersebut. Pertama masuk ke file header,php, pada bagian <title> kita ganti menjadi <? $title ?> tujuannya adalah memanggil nama title yang ada pada User.php dengan nama ‘Form Login’. lalu pada template CSS, bagian href kita ganti kodenya menjadi <?= base_url('template') ?> yang mana ditujukan ke folder public  template  assets  yang mana tempat berada folder css dan teman -temannya.
+29. Selanjutnya kita akan me route css, yang akan digunakan pada form login tersebut. Pertama masuk ke file header,php, pada bagian <title> kita ganti menjadi <? $title ?> tujuannya adalah memanggil nama title yang ada pada User.php dengan nama ‘Form Login’. lalu pada template CSS, bagian href kita ganti kodenya menjadi <?= base_url('template') ?> yang mana ditujukan ke folder public --> template --> assets --> yang mana tempat berada folder css dan teman -temannya.
 
 30. Sama seperti di header, bagian footer khususnya di bagian JavaScript kita ganti kodenya menjadi <?= base_url('template') ?>.
 
@@ -76,7 +86,7 @@ Kali ini kita akan membuat form login beserta validasinya dengan menggunakan Cod
 
 32. Dan kita coba Kembali untuk menjalankan program tersebut dan hasilnya sebagai berikut, terlihat sudah terdapat logo yang baru kita tambahkan dan css/js sudah terpanggil dengan baik. Pada bagian login kita hanya membuat 2 field yang harus diisi yaitu email dan password.
 
-33. Tahap selanjutnya kita akan membuat tampilan pada register, pertama masuk ke dalam folder public  template  pages  dan pilih file auth-register.html. Untuk bagian kodenya kita copy, tetapi hanya bagian body saja, karena untuk header dan footernya sudah kita buat pada folder template sebelumnya yang digunakan oleh login juga.
+33. Tahap selanjutnya kita akan membuat tampilan pada register, pertama masuk ke dalam folder public --> template --> pages --> dan pilih file auth-register.html. Untuk bagian kodenya kita copy, tetapi hanya bagian body saja, karena untuk header dan footernya sudah kita buat pada folder template sebelumnya yang digunakan oleh login juga.
 
 34. Dan ini adalah tampilan dari laman register tersebut. Pada laman register kita membuat 5 field dan 1 checkbox yaitu Nama depan, Nama Belakang, Email, Password, Ulangi Password, dan Checkbox : persetujuan.
 
@@ -84,13 +94,13 @@ Kali ini kita akan membuat form login beserta validasinya dengan menggunakan Cod
 
 36. Kembali ke Controllers, dalam file User.php kita akan membuat method baru dengan nama register. Untuk kodenya kita copy saja dari method index, lalu ganti title dan tampil menjadi register. 
 
-37. Jadi untuk alurnya adalah Ketika user belum terdaftar, maka dia harus daftar terlebih dahulu dengan cara membuat akun baru. Ketika user klik buat akun secara otomatis laman akan berpindah dari login  register.
+37. Jadi untuk alurnya adalah Ketika user belum terdaftar, maka dia harus daftar terlebih dahulu dengan cara membuat akun baru. Ketika user klik buat akun secara otomatis laman akan berpindah dari login --> register.
 
 38. Disini kita telah selesai membuat tampilan untuk login dan register, tahap selanjutnya adalah kita akan membuat action untuk kedua laman tersebut. Pertama kita akan membuat untuk register terlebih dahulu, masuk ke dalam file register.php dan pada untuk form action kita ganti menjadi  <form action="<?= site_url('user/regis') ?>" method="POST">. Untuk method yang digunakan adalah regis. 
 
-39. Sebelum membuat method regis, kita menuju ke folder Models terlebih dahulu dan buat sebuah file dengan nama Login_User.php. Fungsi dari model tersebut adalah sebagai pencetak data yang kita inputkan nantinya dari laman register  masuk ke dalam database. Dapat dilihat dari class yang kita buat, dimana tabel yang dituju adalah tabel login, primarykey = id, serta kolom lainnya yaitu namadpn, namablkng, email, dan password. Pada bagian ini sifatnya case sensitive, dimana jika penamaannya tidak sesuai dengan input id yang ada di register maka data tidak akan terbaca/tercetak kedalam database.
+39. Sebelum membuat method regis, kita menuju ke folder Models terlebih dahulu dan buat sebuah file dengan nama Login_User.php. Fungsi dari model tersebut adalah sebagai pencetak data yang kita inputkan nantinya dari laman register --> masuk ke dalam database. Dapat dilihat dari class yang kita buat, dimana tabel yang dituju adalah tabel login, primarykey = id, serta kolom lainnya yaitu namadpn, namablkng, email, dan password. Pada bagian ini sifatnya case sensitive, dimana jika penamaannya tidak sesuai dengan input id yang ada di register maka data tidak akan terbaca/tercetak kedalam database.
 
-40. Kemudian masuk ke dalam Controllers dan buka file User.php. Lalu kita akan membuat method regis, agar nantinya form yang terdapat pada laman register dapat berfungsi. Jangan lupa untuk import model yang sudah kita buat pada bagian atas line di User.php. Pada kode tersebut ringkasnya adalah kita membuat variabel baru dari model(login_user) dan metode yang digunakan adalah POST, untuk password kita menggunakan salah satu fungsi php yaitu password_hash, fungsinya adalah membuat password yang kita inputkan dari register  database akan berubah menjadi terenkripsi, tujuannya yaitu melindungi password yang kita buat. Untuk insert post digunakan untuk memasukkan semua data yang kita masukkan pada form register. Setelah user melakukan registrasi kita arahkan mereka Kembali ke laman login dengan menggunakan return redirect  user(login). Dan terakhir kita akan membuat pemberitahuan jika user telah berhasil login yaitu dengan mengguankan flash data, flash data akan muncul seperti alert atau pop up tergantung kita nantinya ingin membuat seperti apa. Pertama buat variabel $session dan flash data : setFlashdata(‘message’,’Selamat registrasi berhasil‼!’);. 
+40. Kemudian masuk ke dalam Controllers dan buka file User.php. Lalu kita akan membuat method regis, agar nantinya form yang terdapat pada laman register dapat berfungsi. Jangan lupa untuk import model yang sudah kita buat pada bagian atas line di User.php. Pada kode tersebut ringkasnya adalah kita membuat variabel baru dari model(login_user) dan metode yang digunakan adalah POST, untuk password kita menggunakan salah satu fungsi php yaitu password_hash, fungsinya adalah membuat password yang kita inputkan dari register --> database akan berubah menjadi terenkripsi, tujuannya yaitu melindungi password yang kita buat. Untuk insert post digunakan untuk memasukkan semua data yang kita masukkan pada form register. Setelah user melakukan registrasi kita arahkan mereka Kembali ke laman login dengan menggunakan return redirect --> user(login). Dan terakhir kita akan membuat pemberitahuan jika user telah berhasil login yaitu dengan mengguankan flash data, flash data akan muncul seperti alert atau pop up tergantung kita nantinya ingin membuat seperti apa. Pertama buat variabel $session dan flash data : setFlashdata(‘message’,’Selamat registrasi berhasil‼!’);. 
 
 41. Masih seputar flash data, disini kita akan memanggil/memunculkan message dari flash data Ketika berhasil registrasi. Untuk penempatan flash data kita tempatkan di atas form/field login, pertama kita buat logic if dan kita buat panggil session, lalu get message untuk mengambil pesan (Ketika berhasil registrasi). Untuk model flash data, disini kita akan menggunakan bootstrap alert.
 
@@ -98,7 +108,7 @@ Kali ini kita akan membuat form login beserta validasinya dengan menggunakan Cod
 
 43. Kemudian untuk mengetahui apakah data yang kita isi pada form register masuk ke database, bisa kita cek melalui phpMyAdmin. Terlihat dua data user telah berhasil masuk ke dalam database dan untuk passwordnya sudah terenkripsi seperti yang dijelaskan pada langhkah no. 40. 
 
-44. Tahap terakhir kita akan focus pada bagian login, cara kerjanya adalah Ketika user memasukkan email dan password, system akan melakukan pengecekkan ke dalam database. Jika email/password benar atau terdapat pada data maka akan langsung masuk ke dalam laman home, tetapi jika user salah memasukkan email/password atau bahkan belom terdaftar maka akan keluar alert tidak bisa login. Disini kita akan menggunakan script yang hamper sama seperti register, dimana salah satunya adalah penggunaan flash data. Pertama kita buat method baru yaitu login dan ada, method login berfungsi sebagai pengirim pesan/message kepada user apakah dia dapat login atau tidak dan mengarahkan ke laman yang dituju. Kemudian ada method ada, method ada digunakan untuk melakukan pengecekkan ke database apakah email/password yang dimaksud ada atau tidak. Jadi email/password  method ada  method login untuk mengambil keputusan.
+44. Tahap terakhir kita akan focus pada bagian login, cara kerjanya adalah Ketika user memasukkan email dan password, system akan melakukan pengecekkan ke dalam database. Jika email/password benar atau terdapat pada data maka akan langsung masuk ke dalam laman home, tetapi jika user salah memasukkan email/password atau bahkan belom terdaftar maka akan keluar alert tidak bisa login. Disini kita akan menggunakan script yang hamper sama seperti register, dimana salah satunya adalah penggunaan flash data. Pertama kita buat method baru yaitu login dan ada, method login berfungsi sebagai pengirim pesan/message kepada user apakah dia dapat login atau tidak dan mengarahkan ke laman yang dituju. Kemudian ada method ada, method ada digunakan untuk melakukan pengecekkan ke database apakah email/password yang dimaksud ada atau tidak. Jadi email/password --> method ada --> method login untuk mengambil keputusan.
 
 45. Pada login scriptnya sama seperti register sebelumnya, hanya saya pesan yang diambil berbeda.
 
