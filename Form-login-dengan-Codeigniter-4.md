@@ -1,7 +1,7 @@
 
 ***
 Kali ini kita akan membuat form login beserta validasinya dengan menggunakan Codeigniter 4 + Bootstrap 4. Untuk instalisasi CI 4 kita memilih melalui composer, setelah mendownload software composer kita install seperti biasa dan pilih versi PHP yang ada di laptop/computer kita. Setelah selesai berikut Langkah – langkahnya :
-1. Pertama mencek apakah composer berhasil terinstall di pc kita dengan cara masuk ke cmd dengan mode admin. Kemudian masuk ke dalam folder xampp  php  masukkan perintah composer – v.
+1. Pertama mencek apakah composer berhasil terinstall di pc kita dengan cara masuk ke cmd dengan mode admin. Kemudian masuk ke dalam folder xampp --> php --> masukkan perintah composer – v.
 ![1](https://user-images.githubusercontent.com/62318423/86503151-5336b780-bdd5-11ea-875e-e3fdfd2ffbe1.png)
 
 2. Selanjutnya kita cek versi PHP di pc kita, karena syarat untuk menggunakan CI 4 adalah PHP versi 7. Kita masukkan perintah php -v.
@@ -113,7 +113,7 @@ Kali ini kita akan membuat form login beserta validasinya dengan menggunakan Cod
 37. Jadi untuk alurnya adalah Ketika user belum terdaftar, maka dia harus daftar terlebih dahulu dengan cara membuat akun baru. Ketika user klik buat akun secara otomatis laman akan berpindah dari login --> register.
 ![36](https://user-images.githubusercontent.com/62318423/86503528-356b5180-bdd9-11ea-93fb-9d5d9c73eea1.png)
 
-38. Disini kita telah selesai membuat tampilan untuk login dan register, tahap selanjutnya adalah kita akan membuat action untuk kedua laman tersebut. Pertama kita akan membuat untuk register terlebih dahulu, masuk ke dalam file register.php dan pada untuk form action kita ganti menjadi  <form action="<?= site_url('user/regis') ?>" method="POST">. Untuk method yang digunakan adalah regis. 
+38. Disini kita telah selesai membuat tampilan untuk login dan register, tahap selanjutnya adalah kita akan membuat action untuk kedua laman tersebut. Pertama kita akan membuat untuk register terlebih dahulu, masuk ke dalam file register.php dan pada untuk form action kita ganti menjadi  <form action="<?= site_url('user/regis') ?>" method="POST">, untuk method yang digunakan adalah regis. 
 ![37](https://user-images.githubusercontent.com/62318423/86503531-39976f00-bdd9-11ea-92e8-241758d87594.png)
 
 39. Sebelum membuat method regis, kita menuju ke folder Models terlebih dahulu dan buat sebuah file dengan nama Login_User.php. Fungsi dari model tersebut adalah sebagai pencetak data yang kita inputkan nantinya dari laman register --> masuk ke dalam database. Dapat dilihat dari class yang kita buat, dimana tabel yang dituju adalah tabel login, primarykey = id, serta kolom lainnya yaitu namadpn, namablkng, email, dan password. Pada bagian ini sifatnya case sensitive, dimana jika penamaannya tidak sesuai dengan input id yang ada di register maka data tidak akan terbaca/tercetak kedalam database.
