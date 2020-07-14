@@ -2,24 +2,34 @@
 ***
 Kali ini kita akan membuat halaman utama melanjutkan dari form login yang telah kita buat sebelumnya. Kita akan membuat CRUD (Create, Read, Update, dan Delete) pada sebuah tabel database. Disini kita akan menggunakan framework CI 4 yang baru, hal ini bertujuan agar menghindari kesalahan pada framework dan nanti jika sudah selesai akan digabung ke framework form login sebelumnya. Langkah – langkahnya sebagai berikut :
 1. Pertama membuat sebuah tampilan form html di Views dan diberi nama viewUser.php. 
+![1](https://user-images.githubusercontent.com/62318423/87371766-373ecd00-c5b0-11ea-9d65-6edc2a6fc7e0.png)
 
 2. Kemudian kita coba jalankan, maka hasilnya seperti gambar berikut.
+![2](https://user-images.githubusercontent.com/62318423/87371772-39089080-c5b0-11ea-8ea1-b9cd7957a052.png)
 
 3. Selanjutnya masuk ke controllers User, tambahkan method baru yaitu add_new dan save. Mungkin pada awalnya kodingan akan eror, hal ini karena kita belum membuat model(UserModel) dalam App/Models.
+![3](https://user-images.githubusercontent.com/62318423/87371782-3b6aea80-c5b0-11ea-802f-cd4a31f35fbd.png)
 
 4. Setelah itu masuk ke dalam Models dan buat fungsi saveUser. Fungsi tersebut digunakan untuk menyimpan data ke dalam database, Ketika kita masuk ke bagian add user/tambah data.
+![4](https://user-images.githubusercontent.com/62318423/87371786-3dcd4480-c5b0-11ea-85f6-2f4f22412aa0.png)
 
 5. Tahap selanjutnya adalah Update Data, kita akan tambahkan link untuk memanggil form edit ke masing-masing baris data yang ditampilkan pada user_view di app/Views. Bisa dilihat pada line 30 – 40. Alurnya adalah Ketika kita klik edit, maka request akan masuk ke dalam controllers user --> method edit dan dalam method edit akan menampilkan data sesuai dengan user_id yang kita pilih. 
+![5](https://user-images.githubusercontent.com/62318423/87371727-2aba7480-c5b0-11ea-8412-27c89feea39f.png)
 
 6. Dan ini adalah data yang terdapat di database dan kita tampilkan ke dalam web.
+![6](https://user-images.githubusercontent.com/62318423/87371740-2e4dfb80-c5b0-11ea-81d8-28ea72cade44.png)
 
 7. Kembali ke controllers user, tambahkan method baru yaitu edit dan update. Edit digunakan untuk data user yang hendk kita edit, sedangkan update digunakan untuk mengupdate/mengubah data dari form ke database.
+![7](https://user-images.githubusercontent.com/62318423/87371741-3017bf00-c5b0-11ea-9af1-d96243d774f8.png)
 
 8. Selanjutnya kita akan buat tampilan edit user, masuk ke dalam views dan buat file baru dengan nama editUser.php. 
+![8](https://user-images.githubusercontent.com/62318423/87371747-327a1900-c5b0-11ea-898e-8bb9045e4184.png)
 
 9. Dan ini adalah tampilan dari form edit user, secara otomatis menampilkan data user yang kita pilih dan untuk bagian id kita disable/tidak dapat diedit.
+![9](https://user-images.githubusercontent.com/62318423/87371752-33ab4600-c5b0-11ea-901f-b12f1e9d769a.png)
 
 10. Kembali ke userModel dan kita tambahkan fungsi updateUser yang nantinya digunakan untuk mengupdate data data user ke database.
+![10](https://user-images.githubusercontent.com/62318423/87371761-35750980-c5b0-11ea-88b2-0bbd2ae99ef0.png)
 
 11. Tahap terakhir adalah delete/hapus data, pada viewUser pada kolom aksi tambahkan satu button dan kita beri nama Delete
 
