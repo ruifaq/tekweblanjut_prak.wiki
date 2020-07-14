@@ -62,24 +62,27 @@ Kali ini kita akan membuat halaman utama melanjutkan dari form login yang telah 
 ![20](https://user-images.githubusercontent.com/62318423/87372019-ccda5c80-c5b0-11ea-9cbc-f4b6d8a9f135.png)
 
 21. Pada controllers user, masuk di method login kita tambahkan session dan flash data. Disini kita menggunakan fungsi POST. Ketika kita memasukkan email pada form login, email akan diambil dan disimpan sebagai message(flash data). Nantinya message tersebut akan kita tampilkan di viewUser.
-
-22. Pada viewUser message tadi kita ambil dengan cara berikut dan disini kita menggunakan alert, hasilnya bisa dilihat di Langkah 17.
 ![21](https://user-images.githubusercontent.com/62318423/87372325-77527f80-c5b1-11ea-91a2-a3ddf8bfe6e8.png)
 
-23. kemudian alert kita juga buat untuk tambah data, edit dan delete.
+22. Pada viewUser message tadi kita ambil dengan cara berikut dan disini kita menggunakan alert, hasilnya bisa dilihat di Langkah 17.
 ![22](https://user-images.githubusercontent.com/62318423/87372328-791c4300-c5b1-11ea-9591-6cf1126cb32b.png)
 
-24. Kemudian di controller home (untuk crud), method saveUser, updateUser, dan deleteUser kita tanmbahkan flash data sebagai berikut.
+23. kemudian alert kita juga buat untuk tambah data, edit dan delete.
 ![23](https://user-images.githubusercontent.com/62318423/87372332-7ae60680-c5b1-11ea-99ec-a31d4a6b4e10.png)
 
-25. Dan hasilnya seperti gambar dibawah, untuk edit dan delete hasilnya sama.
+24. Kemudian di controller home (untuk crud), method saveUser, updateUser, dan deleteUser kita tanmbahkan flash data sebagai berikut.
 ![24](https://user-images.githubusercontent.com/62318423/87372335-7cafca00-c5b1-11ea-9ba7-a2e5876e231e.png)
 
-26. Untuk delete, akan muncul sebuah model apakah kita bersedia menghapus data user atau tidak. 
+25. Dan hasilnya seperti gambar dibawah, untuk edit dan delete hasilnya sama.
 ![25](https://user-images.githubusercontent.com/62318423/87372336-7d486080-c5b1-11ea-8721-d24c9f9edb57.png)
 
-27. Untuk dibagian model delete sebagai berikut.
+26. Untuk delete, akan muncul sebuah model apakah kita bersedia menghapus data user atau tidak. 
 ![26](https://user-images.githubusercontent.com/62318423/87372313-715c9e80-c5b1-11ea-92a5-36c81adb6fe6.png)
 
-28. Sedangkan ini adalah javascript yang kita gunakan untuk aktifasi modal bootstrap tersebut.
+27. Untuk dibagian model delete sebagai berikut.
 ![27](https://user-images.githubusercontent.com/62318423/87372319-74578f00-c5b1-11ea-86e9-24c9629c81dc.png)
+
+28. Sedangkan ini adalah javascript yang kita gunakan untuk aktifasi modal bootstrap tersebut.
+![28](https://user-images.githubusercontent.com/62318423/87372322-76215280-c5b1-11ea-891b-fee905681c64.png)
+
+***
