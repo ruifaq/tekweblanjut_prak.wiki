@@ -81,35 +81,51 @@ Ketika registrasi berhasil.
 ![20](https://user-images.githubusercontent.com/62318423/88615602-785cd400-d0bc-11ea-8d4e-0570bb7ff485.png)
 
 22. Pertama yang kita lakukan adalah membuat folder coba(Aplikasi Angular) dan menambahkan sebuah folder/resouces yang digunakan untuk Aplikasi Angular tersebut diantaranya detail-alamat, tambah-alamat, dan dialog-konfirmasi. 
+![21](https://user-images.githubusercontent.com/62318423/88625420-e8765480-d0d2-11ea-851f-cb964be8272c.png)
 
 23. Selanjutnya masuk ke bagian coba.module.ts dan kita masukkan resources yang dibutuhkan terutama bagian tampilan.
+![22](https://user-images.githubusercontent.com/62318423/88625432-ead8ae80-d0d2-11ea-9d76-14ed6195e4e6.png)
 
 24. Masuk ke bagian coba.component.ts, disini merupakan tempat untuk menjalakankan tampilan terlihat pada templateUrl. Dimana Ketika system mengarah ke coba/Aplikasi Angular, maka coba.component.html akan dieksekusi. Kemudian pada bagian bawah terdapat kode getData, dimana kdoe tersebut digunakan untuk menampilkan/mengambil data dari database(penjelasan di poin selanjutnya). Serta terdapat beberapa fungsi lainnya yaitu buatAlamat, detailAlamat, konfirmasiHapus, dan editAlamat. Fungsi – fungsi tersebut digunakan sebagai validator ke bagian system lainnya, misal pada fungsi buatAlamat kita akan diarahkan ke class TambahAlamatComponent. 
+![23](https://user-images.githubusercontent.com/62318423/88625439-edd39f00-d0d2-11ea-88ca-13d9b74b08c0.png)
 
 Kemudian system akan menampilkan sebuah dialog yang terdapat pada file tambah-alamat.component.html. Setelah itu terdapat sebuah fungsi simpan(data), fungsi tersebut digunakan Ketika kita telah mengisi form dialog tersebut data akan dikirimkan ke dalam database. Dan pada fungsi tersebut juga terdapat alert, dimana alert tersebut akan muncul Ketika kita telah berhasil menambahkan data baru.
+![23b](https://user-images.githubusercontent.com/62318423/88625449-f0ce8f80-d0d2-11ea-9090-ea5466a29e04.png)
 
 25. Berikut tampilan Ketika kita berhasil menambahkan data baru. Tidak hanya saat menambahkan data baru, untuk edit dan hapus juga diberikan alert.
+![24](https://user-images.githubusercontent.com/62318423/88625461-f4faad00-d0d2-11ea-9014-d89fc34180fd.png)
 
 26. Berikut adalah gambaran dari Aplikasi Angular tersebut :
 a.	Tambah Alamat.
+![25a](https://user-images.githubusercontent.com/62318423/88625605-4b67eb80-d0d3-11ea-9006-9844b4318924.png)
 
 b. Detail.
+![25b](https://user-images.githubusercontent.com/62318423/88625315-b82eb600-d0d2-11ea-9d74-6aa5d2273cdc.png)
 
 c. Edit.
+![25c](https://user-images.githubusercontent.com/62318423/88625318-b9f87980-d0d2-11ea-996e-228f8a9b2a08.png)
 
 d. Hapus. 
+![25d](https://user-images.githubusercontent.com/62318423/88625321-bbc23d00-d0d2-11ea-99ea-3587082bb6ea.png)
 
 27.  Kemudiaan ada bagian logout, Ketika di klik maka kita akan diarahkan Kembali ke bagian login.
+![26a](https://user-images.githubusercontent.com/62318423/88625324-bd8c0080-d0d2-11ea-8171-f8206ac509a5.png)
+![26b](https://user-images.githubusercontent.com/62318423/88625328-bebd2d80-d0d2-11ea-80e6-d6c19f7cf2ff.png)
 
 28. Melanjutkan dari poin 24, kita akan membuat API menggunakan Codeigniter 3. Pertama, pastikan Apache aktif, selanjutnya menginstal Codeigniter dan gunakan Codeigniter yang sudah dikonfirgurasi agar dapat digunakan untuk keperluan pembuatan API. Sebelum itu kita download file dari repositori github https://github.com/faridsurya/restapi_codeigniter3, lalu pindahkan ke dalam folder htdocs pada XAMPP dan ubah Namanya menjadi rest-api. Jika semua bahan sudah siap kita lanjutkan pengerjaanya, Pertama mengatur koneksi HTTP Angular, kita perlu untuk memasang modul HTTP pada app.module.ts.
+![27](https://user-images.githubusercontent.com/62318423/88625334-c086f100-d0d2-11ea-8780-0073cbaea043.png)
 
 29. Kemudian membuat api.service.ts dengan perintah “ng g service api” pada cmd/terminal, perintah tersebut akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts. (gambar diambil dari projek yang berbeda).
+![28](https://user-images.githubusercontent.com/62318423/88625374-d3012a80-d0d2-11ea-88d5-f45047e6b2f1.png)
 
 File yang dihasilkan sebagai berikut.
+![28b](https://user-images.githubusercontent.com/62318423/88625379-d7c5de80-d0d2-11ea-8ddc-0ba6437e5eac.png)
 
 30. Setelah itu buatlah fungsi “export class ApiService” pada api.service.ts.
+![29](https://user-images.githubusercontent.com/62318423/88625395-de545600-d0d2-11ea-82c4-ec0e4a4cf1c6.png)
 
 31. Selanjutnya menambahkan kode pada app.component.ts yang nantinya akan digunakan untuk memanggil data pada server melalui komponen app.component.ts. Terdapat tiga bagian kode yang harus ditambahkan pada file app.component.ts yaitu this.getData(), this.api, baca().
+![30](https://user-images.githubusercontent.com/62318423/88625406-e3190a00-d0d2-11ea-9b74-2c8a3742d660.png)
 
 32. Kemudian kita perlu menyediakan Data pada API Codeigniter agar API yang kita buat dapat membaca data yang tersimpan dalam Mysql database maka perlu dilakukan pengaturan koneksi database pada Codeigniter. Buka file pada “application/config/database.php” dan isikan “dbbukualamat” pada atribut “database”.
 
