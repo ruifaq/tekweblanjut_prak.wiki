@@ -1,39 +1,51 @@
 
 ***
-Kali ini kita akan membuat sebuah aplikasi, dimana didalamnya terdapat form login dan CRUD. Untuk bagian front end kita akan menggunakan Angular dan untuk Back end kita menggunakan CI, dimana CI kita gunakan sebagai rest api. Disini kita akan lebih fokus ke bagian struktur aplikasi, login, dan rest api untuk bagian penjelasannya, langkah - langkahnya sebagai berikut :
+Kali ini kita akan membuat sebuah aplikasi, dimana didalamnya terdapat form login dan CRUD. Untuk bagian Frontend kita akan menggunakan Angular dan untuk Backend kita menggunakan CI, dimana CI kita gunakan sebagai rest api. Disini kita akan lebih fokus ke bagian struktur aplikasi, login, dan rest api untuk bagian penjelasannya, langkah - langkahnya sebagai berikut :
 1. Pertama disini kita membuat form login untuk aplikasi buku alamat, tetapi disini kita tidak membuat dari awal melaikan memakai sebuah template. Yang diperlukan sebagai berikut :
-a.	Unduh atau tiru kode sumber proyek Sudut dari https://github.com/cornflourblue/angular-9-registration-login-example
-b.	Instal semua paket npm yang diperlukan dengan menjalankan npm installatau npm idari baris perintah di folder root proyek (di mana package.json berada).
-c.	Mulai aplikasi dengan menjalankan npm startdari baris perintah di folder root proyek, ini akan mengkompilasi aplikasi Angular dan secara otomatis meluncurkannya di browser pada URL http://localhost:4200.
+a.	Unduh kode sumber proyek dari https://github.com/cornflourblue/angular-9-registration-login-example
+b.	Install semua paket npm yang diperlukan dengan menjalankan npm install atau npm i dari baris perintah di folder root proyek (di mana package.json berada).
+c.	Mulai aplikasi dengan menjalankan npm start dari baris perintah di folder root proyek, ini akan mengkompilasi aplikasi Angular dan secara otomatis meluncurkannya di browser pada URL http://localhost:4200.
 d.	Anda juga dapat memulai aplikasi dengan perintah CLI Angular ng serve --open. Untuk melakukan ini pertama instal CLI Angular secara global pada sistem Anda dengan perintah npm install -g @angular/cli.
 
 2. Kita mulai dari poin 2, download atau clone souce kode dari github tersebut, selanjutnya letakkan di windows c bagian users.
+![1](https://user-images.githubusercontent.com/62318423/88614797-b8bb5280-d0ba-11ea-8de6-c0f0b0620658.png)
 
 3. masuk ke poin 3, buka cmd dan masuk ke dalam folder yang sudah kita download tadi. Kemudian install paket npm yang diperlukan, karena jika tidak maka projek tidak dapat dijalankan.
+![2](https://user-images.githubusercontent.com/62318423/88614808-bc4ed980-d0ba-11ea-9cf0-b1d5ea41075c.png)
 
 Jika semua Langkah sudah dilakukan coba jalankan projek dengan perintah npm start/ng serve.
+![2b](https://user-images.githubusercontent.com/62318423/88614824-c670d800-d0ba-11ea-872b-b1ea7aec3976.png)
 
 4. Dan hasilnya sebagai berikut.
+![3](https://user-images.githubusercontent.com/62318423/88614678-7560e400-d0ba-11ea-9d61-57ec042b36fd.png)
 
 5. Selanjutnya kita buka projek tersebut dengan menggunakan kode editor, disini saya menggunakan Visual Studio Code.
+![4](https://user-images.githubusercontent.com/62318423/88614683-785bd480-d0ba-11ea-945e-9aa5d5d1ab43.png)
 
 6. Pertama kita lihat pada bagian app terdapat beberapa folder dan file. Kita masuk ke app.module.ts terlebih dahulu, perlu diketahui bahwa template ini menggunakan beckend palsu untuk bagian login dan registrasi. Di sinilah penyedia backend palsu ditambahkan ke aplikasi, untuk beralih ke backend nyata cukup hapus yang fakeBackendProvider.
+![5](https://user-images.githubusercontent.com/62318423/88614686-7b56c500-d0ba-11ea-867e-9d1a0e4bc454.png)
 
 7. Kemudian masuk ke file app.component.ts yang merupakan komponen root dari aplikasi, itu mendefinisikan tag root aplikasi seperti <app></app>halnya properti pemilih @Component()dekorator. Selain digunakan untuk menampilkan halaman utama, app.component.ts digunakan untuk logout dimana link tersebut menuju ke bagian login.
+![6](https://user-images.githubusercontent.com/62318423/88614715-890c4a80-d0ba-11ea-8825-7ce12156965b.png)
 
 8. Kemudian masuk ke app.component.ts, disini adalah tempat tampilan utama dan navigasi, untuk navigasi hanya ditampilkan untuk pengguna yang diautentikasi, komponen alert global, dan router-outlet, komponen untuk menampilkan konten setiap tampilan berdasarkan rute. Bagian kodenya sebagai berikut.
+![7a](https://user-images.githubusercontent.com/62318423/88614721-8c073b00-d0ba-11ea-8900-16b4c2a4e9e6.png)
 
 Dan jika di run di browser, tampilannya sebagai berikut :
-
+![7b](https://user-images.githubusercontent.com/62318423/88614726-8f022b80-d0ba-11ea-82bd-c48efeae0a70.png)
 *) Beberapa bagian sudah dimodifikasi sebelumnya.
 
 9. Selanjutnya masuk ke bagian app-routing.module.ts, ini merupakan tempat navigasi aplikasi. Misal kita ingin mengakses laman users, pertama proses akan masuk ke app-routing, setelah itu masuk ke user module, dan pada bagian user module akan me load data dan tampilan pada laman user.
+![8](https://user-images.githubusercontent.com/62318423/88614974-223b6100-d0bb-11ea-8fd2-83795933a195.png)
 
 10. Kemudian kita masuk ke folder account, bagian login. Disini kita menggunakan validasi untuk username dan password. Disini lah tempat penggunaan beckend palsu sebelumnya. Dimana untuk system validasi terdapat dibagian folder _services.
+![9](https://user-images.githubusercontent.com/62318423/88614770-a93c0980-d0ba-11ea-9968-66c739853831.png)
 
 11. Berikut tampilan jika username dan password benar, maka akan lengsung diarahkan ke bagian halaman utama. 
+![10](https://user-images.githubusercontent.com/62318423/88614778-accf9080-d0ba-11ea-8260-62f4110ea947.png)
 
 Sedangkan jika username atau password salah maka akan muncul alert dan tidak bisa masuk ke dalam halaman utama. Untuk bagian alert terdapat difolder _services.
+![10b](https://user-images.githubusercontent.com/62318423/88614793-b6f18f00-d0ba-11ea-983a-22100f6a1170.png)
 
 12. Dan ini kode untuk dibagian tampilannya.
 
