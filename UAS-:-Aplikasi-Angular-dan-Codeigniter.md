@@ -2,10 +2,10 @@
 ***
 Kali ini kita akan membuat sebuah aplikasi, dimana didalamnya terdapat form login dan CRUD. Untuk bagian Frontend kita akan menggunakan Angular dan untuk Backend kita menggunakan CI, dimana CI kita gunakan sebagai rest api. Disini kita akan lebih fokus ke bagian struktur aplikasi, login, dan rest api untuk bagian penjelasannya, langkah - langkahnya sebagai berikut :
 1. Pertama disini kita membuat form login untuk aplikasi buku alamat, tetapi disini kita tidak membuat dari awal melaikan memakai sebuah template. Yang diperlukan sebagai berikut :
-a.	Unduh kode sumber proyek dari https://github.com/cornflourblue/angular-9-registration-login-example
-b.	Install semua paket npm yang diperlukan dengan menjalankan npm install atau npm i dari baris perintah di folder root proyek (di mana package.json berada).
-c.	Mulai aplikasi dengan menjalankan npm start dari baris perintah di folder root proyek, ini akan mengkompilasi aplikasi Angular dan secara otomatis meluncurkannya di browser pada URL http://localhost:4200.
-d.	Anda juga dapat memulai aplikasi dengan perintah CLI Angular ng serve --open. Untuk melakukan ini pertama instal CLI Angular secara global pada sistem Anda dengan perintah npm install -g @angular/cli.
+* Unduh kode sumber proyek dari https://github.com/cornflourblue/angular-9-registration-login-example
+* Install semua paket npm yang diperlukan dengan menjalankan npm install atau npm i dari baris perintah di folder root proyek (di mana package.json berada).
+* Mulai aplikasi dengan menjalankan npm start dari baris perintah di folder root proyek, ini akan mengkompilasi aplikasi Angular dan secara otomatis meluncurkannya di browser pada URL http://localhost:4200.
+* Anda juga dapat memulai aplikasi dengan perintah CLI Angular ng serve --open. Untuk melakukan ini pertama instal CLI Angular secara global pada sistem Anda dengan perintah npm install -g @angular/cli.
 
 2. Kita mulai dari poin 2, download atau clone source kode dari github tersebut, selanjutnya letakkan di windows c bagian users.
 ![1](https://user-images.githubusercontent.com/62318423/88614797-b8bb5280-d0ba-11ea-8de6-c0f0b0620658.png)
@@ -13,7 +13,7 @@ d.	Anda juga dapat memulai aplikasi dengan perintah CLI Angular ng serve --open.
 3. masuk ke poin 3, buka cmd dan masuk ke dalam folder yang sudah kita download tadi. Kemudian install paket npm yang diperlukan, karena jika tidak maka projek tidak dapat dijalankan.
 ![2](https://user-images.githubusercontent.com/62318423/88614808-bc4ed980-d0ba-11ea-9cf0-b1d5ea41075c.png)
 
-Jika semua Langkah sudah dilakukan coba jalankan projek dengan perintah npm start/ng serve.
+* Jika semua Langkah sudah dilakukan coba jalankan projek dengan perintah npm start/ng serve.
 ![2b](https://user-images.githubusercontent.com/62318423/88614824-c670d800-d0ba-11ea-872b-b1ea7aec3976.png)
 
 4. Dan hasilnya sebagai berikut.
@@ -31,7 +31,7 @@ Jika semua Langkah sudah dilakukan coba jalankan projek dengan perintah npm star
 8. Kemudian masuk ke app.component.ts, disini adalah tempat tampilan utama dan navigasi, untuk navigasi hanya ditampilkan untuk pengguna yang diautentikasi, komponen alert global, dan router-outlet, komponen untuk menampilkan konten setiap tampilan berdasarkan rute. Bagian kodenya sebagai berikut.
 ![7a](https://user-images.githubusercontent.com/62318423/88614721-8c073b00-d0ba-11ea-8900-16b4c2a4e9e6.png)
 
-Dan jika di run di browser, tampilannya sebagai berikut :
+* Dan jika di run di browser, tampilannya sebagai berikut :
 ![7b](https://user-images.githubusercontent.com/62318423/88614726-8f022b80-d0ba-11ea-82bd-c48efeae0a70.png)
 *) Beberapa bagian sudah dimodifikasi sebelumnya.
 
@@ -44,7 +44,7 @@ Dan jika di run di browser, tampilannya sebagai berikut :
 11. Berikut tampilan jika username dan password benar, maka akan lengsung diarahkan ke bagian halaman utama. 
 ![10](https://user-images.githubusercontent.com/62318423/88614778-accf9080-d0ba-11ea-8260-62f4110ea947.png)
 
-Sedangkan jika username atau password salah maka akan muncul alert dan tidak bisa masuk ke dalam halaman utama. Untuk bagian alert terdapat difolder _services.
+* Sedangkan jika username atau password salah maka akan muncul alert dan tidak bisa masuk ke dalam halaman utama. Untuk bagian alert terdapat difolder _services.
 ![10b](https://user-images.githubusercontent.com/62318423/88614793-b6f18f00-d0ba-11ea-983a-22100f6a1170.png)
 
 12. Dan ini kode untuk dibagian tampilannya.
@@ -59,7 +59,7 @@ Sedangkan jika username atau password salah maka akan muncul alert dan tidak bis
 15. Dan ini adalah tampilan Ketika dijalankan di browser.
 ![14](https://user-images.githubusercontent.com/62318423/88615558-667b3100-d0bc-11ea-86ee-5fbe8bea0da8.png)
 
-Ketika registrasi berhasil.
+* Ketika registrasi berhasil.
 ![14b](https://user-images.githubusercontent.com/62318423/88615563-6844f480-d0bc-11ea-85c4-4be850f8086a.png)
 
 16.  Kemudian untuk bagain account.module.ts sebagai berikut.
@@ -89,23 +89,23 @@ Ketika registrasi berhasil.
 24. Masuk ke bagian coba.component.ts, disini merupakan tempat untuk menjalakankan tampilan terlihat pada templateUrl. Dimana Ketika system mengarah ke coba/Aplikasi Angular, maka coba.component.html akan dieksekusi. Kemudian pada bagian bawah terdapat kode getData, dimana kdoe tersebut digunakan untuk menampilkan/mengambil data dari database(penjelasan di poin selanjutnya). Serta terdapat beberapa fungsi lainnya yaitu buatAlamat, detailAlamat, konfirmasiHapus, dan editAlamat. Fungsi – fungsi tersebut digunakan sebagai validator ke bagian system lainnya, misal pada fungsi buatAlamat kita akan diarahkan ke class TambahAlamatComponent. 
 ![23](https://user-images.githubusercontent.com/62318423/88625439-edd39f00-d0d2-11ea-88ca-13d9b74b08c0.png)
 
-Kemudian system akan menampilkan sebuah dialog yang terdapat pada file tambah-alamat.component.html. Setelah itu terdapat sebuah fungsi simpan(data), fungsi tersebut digunakan Ketika kita telah mengisi form dialog tersebut data akan dikirimkan ke dalam database. Dan pada fungsi tersebut juga terdapat alert, dimana alert tersebut akan muncul Ketika kita telah berhasil menambahkan data baru.
+* Kemudian system akan menampilkan sebuah dialog yang terdapat pada file tambah-alamat.component.html. Setelah itu terdapat sebuah fungsi simpan(data), fungsi tersebut digunakan Ketika kita telah mengisi form dialog tersebut data akan dikirimkan ke dalam database. Dan pada fungsi tersebut juga terdapat alert, dimana alert tersebut akan muncul Ketika kita telah berhasil menambahkan data baru.
 ![23b](https://user-images.githubusercontent.com/62318423/88625449-f0ce8f80-d0d2-11ea-9090-ea5466a29e04.png)
 
 25. Berikut tampilan Ketika kita berhasil menambahkan data baru. Tidak hanya saat menambahkan data baru, untuk edit dan hapus juga diberikan alert.
 ![24](https://user-images.githubusercontent.com/62318423/88625461-f4faad00-d0d2-11ea-9014-d89fc34180fd.png)
 
 26. Berikut adalah gambaran dari Aplikasi Angular tersebut :
-a.	Tambah Alamat.
+* Tambah Alamat.
 ![25a](https://user-images.githubusercontent.com/62318423/88625605-4b67eb80-d0d3-11ea-9006-9844b4318924.png)
 
-b. Detail.
+* Detail.
 ![25b](https://user-images.githubusercontent.com/62318423/88625315-b82eb600-d0d2-11ea-9d74-6aa5d2273cdc.png)
 
-c. Edit.
+* Edit.
 ![25c](https://user-images.githubusercontent.com/62318423/88625318-b9f87980-d0d2-11ea-996e-228f8a9b2a08.png)
 
-d. Hapus. 
+* Hapus. 
 ![25d](https://user-images.githubusercontent.com/62318423/88626560-08a71300-d0d5-11ea-89f1-b136ef1fe66f.png)
 
 27.  Kemudiaan ada bagian logout, Ketika di klik maka kita akan diarahkan Kembali ke bagian login.
@@ -118,7 +118,8 @@ d. Hapus.
 29. Kemudian membuat api.service.ts dengan perintah “ng g service api” pada cmd/terminal, perintah tersebut akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts. (gambar diambil dari projek yang berbeda).
 ![28](https://user-images.githubusercontent.com/62318423/88625374-d3012a80-d0d2-11ea-88d5-f45047e6b2f1.png)
 
-File yang dihasilkan sebagai berikut.
+* File yang dihasilkan sebagai berikut.
+
 ![28b](https://user-images.githubusercontent.com/62318423/88625379-d7c5de80-d0d2-11ea-8ddc-0ba6437e5eac.png)
 
 30. Setelah itu buatlah fungsi “export class ApiService” pada api.service.ts.
@@ -136,7 +137,7 @@ File yang dihasilkan sebagai berikut.
 34. Kemudian kita run programnya dan hasilnya sebagai berikut, dimana data yang tampil sama dengan data yang terdapat dalam database dbbukualamat.
 ![33](https://user-images.githubusercontent.com/62318423/88626645-28d6d200-d0d5-11ea-99e1-0028b173714c.png)
 
-Dan ini adalah isi dari dbbukualamat.
+* Dan ini adalah isi dari dbbukualamat.
 ![33b](https://user-images.githubusercontent.com/62318423/88626652-2aa09580-d0d5-11ea-9d02-708f9b5a348f.png)
 
 ***
