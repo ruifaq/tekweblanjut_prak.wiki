@@ -7,7 +7,7 @@ b.	Install semua paket npm yang diperlukan dengan menjalankan npm install atau n
 c.	Mulai aplikasi dengan menjalankan npm start dari baris perintah di folder root proyek, ini akan mengkompilasi aplikasi Angular dan secara otomatis meluncurkannya di browser pada URL http://localhost:4200.
 d.	Anda juga dapat memulai aplikasi dengan perintah CLI Angular ng serve --open. Untuk melakukan ini pertama instal CLI Angular secara global pada sistem Anda dengan perintah npm install -g @angular/cli.
 
-2. Kita mulai dari poin 2, download atau clone souce kode dari github tersebut, selanjutnya letakkan di windows c bagian users.
+2. Kita mulai dari poin 2, download atau clone source kode dari github tersebut, selanjutnya letakkan di windows c bagian users.
 ![1](https://user-images.githubusercontent.com/62318423/88614797-b8bb5280-d0ba-11ea-8de6-c0f0b0620658.png)
 
 3. masuk ke poin 3, buka cmd dan masuk ke dalam folder yang sudah kita download tadi. Kemudian install paket npm yang diperlukan, karena jika tidak maka projek tidak dapat dijalankan.
@@ -48,27 +48,37 @@ Sedangkan jika username atau password salah maka akan muncul alert dan tidak bis
 ![10b](https://user-images.githubusercontent.com/62318423/88614793-b6f18f00-d0ba-11ea-983a-22100f6a1170.png)
 
 12. Dan ini kode untuk dibagian tampilannya.
+![11](https://user-images.githubusercontent.com/62318423/88615612-7eeb4b80-d0bc-11ea-962d-5c5092578b9c.png)
 
 13. Kemudian kita masuk ke bagian register, sama seperti halnya login disini terdapat validasi untuk data yang disini seperti password, username dll. Untuk bagian password memiliki batas minimal Panjang karakter yaitu 6. Serta alert Ketika kita telah berhasil melakukan register.
+![12](https://user-images.githubusercontent.com/62318423/88615520-4e0b1680-d0bc-11ea-93b6-b39fc40291b7.png)
 
 14. Untuk bagian tampilannya sebagai berikut.
+![13](https://user-images.githubusercontent.com/62318423/88615547-611de680-d0bc-11ea-8952-cc4fadd97468.png)
 
 15. Dan ini adalah tampilan Ketika dijalankan di browser.
+![14](https://user-images.githubusercontent.com/62318423/88615558-667b3100-d0bc-11ea-86ee-5fbe8bea0da8.png)
 
 Ketika registrasi berhasil.
+![14b](https://user-images.githubusercontent.com/62318423/88615563-6844f480-d0bc-11ea-85c4-4be850f8086a.png)
 
 16.  Kemudian untuk bagain account.module.ts sebagai berikut.
+![15](https://user-images.githubusercontent.com/62318423/88615365-fcfb2280-d0bb-11ea-99e3-654ab560f7c9.png)
 
 17. Dan untuk bagian account-routing.module.ts sebagai berikut.
-
+![16](https://user-images.githubusercontent.com/62318423/88615382-05535d80-d0bc-11ea-98f3-71a9dd845301.png)
 
 18. Selanjutnya kita masuk ke bagian halaman utama, dimana terdapat bagian header yang merupakan navigation bar. Pada header terdapat home, CRUD(Aplikasi Angular), dan logout. Untuk tampilan dibawah merupakan tampilan dari dua file berbeda yaitu app.component.html sebagai navigation bar dan home.component.html sebagai isi. Pada bagian bawah terdapat sebuah link masuk ke Aplikasi Angular, sebenarnya fungsinya sama seperti menu CRUD pada bagian navbar yaitu masuk ke dalam Aplikasi Angular.
+![17](https://user-images.githubusercontent.com/62318423/88615439-21ef9580-d0bc-11ea-9116-c76c64e4527d.png)
 
 19.  Untuk kode bagain app.component.html dapat dilihat pada poin 8, untuk kode pada bagian home.component.html sebagai berikut. Perlu diketahui Ketika kita berhasil masuk maka ada ucapan selamat datang dan nama yang tampil sesuai dengan dengan username pada saat kita login.
+![18](https://user-images.githubusercontent.com/62318423/88615568-6aa74e80-d0bc-11ea-915e-55a64ffa6e72.png)
 
 20. Untuk bagian validasinya dapat kita lihat di home.component.ts, user disini sebagai permisalan dari class User dan firstName kita ambil dari class User. Untuk class User terdapat dalam folder _models.
+![19](https://user-images.githubusercontent.com/62318423/88615590-72ff8980-d0bc-11ea-841a-ac23b059e266.png)
 
 21. Kemudian kita akan membuat bagian Aplikasi Angular, untuk tampilannya akan seperti berikut. Untuk tampilannya kita ambil dari projek buku-alamat sebelumnya dan mengubah beberapa bagian. Pada Aplikasi Angular tersebut terdapat judul, button tambah alamat, list user, menu item(detail, edit, dan hapus).
+![20](https://user-images.githubusercontent.com/62318423/88615602-785cd400-d0bc-11ea-8d4e-0570bb7ff485.png)
 
 22. Pertama yang kita lakukan adalah membuat folder coba(Aplikasi Angular) dan menambahkan sebuah folder/resouces yang digunakan untuk Aplikasi Angular tersebut diantaranya detail-alamat, tambah-alamat, dan dialog-konfirmasi. 
 
