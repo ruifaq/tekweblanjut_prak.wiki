@@ -106,7 +106,7 @@ c. Edit.
 ![25c](https://user-images.githubusercontent.com/62318423/88625318-b9f87980-d0d2-11ea-996e-228f8a9b2a08.png)
 
 d. Hapus. 
-![25d](https://user-images.githubusercontent.com/62318423/88625321-bbc23d00-d0d2-11ea-99ea-3587082bb6ea.png)
+![25d](https://user-images.githubusercontent.com/62318423/88626560-08a71300-d0d5-11ea-89f1-b136ef1fe66f.png)
 
 27.  Kemudiaan ada bagian logout, Ketika di klik maka kita akan diarahkan Kembali ke bagian login.
 ![26a](https://user-images.githubusercontent.com/62318423/88625324-bd8c0080-d0d2-11ea-8171-f8206ac509a5.png)
@@ -128,10 +128,15 @@ File yang dihasilkan sebagai berikut.
 ![30](https://user-images.githubusercontent.com/62318423/88625406-e3190a00-d0d2-11ea-9b74-2c8a3742d660.png)
 
 32. Kemudian kita perlu menyediakan Data pada API Codeigniter agar API yang kita buat dapat membaca data yang tersimpan dalam Mysql database maka perlu dilakukan pengaturan koneksi database pada Codeigniter. Buka file pada “application/config/database.php” dan isikan “dbbukualamat” pada atribut “database”.
+![31](https://user-images.githubusercontent.com/62318423/88626665-30967680-d0d5-11ea-8380-aa1afa7caf6e.png)
 
 33. Setelah itu buka file “application/controllers/Api.php” yang ada pada aplikasi API Codeigniter. Disini saya menemukan masalah dimana Ketika mencoba menjalankan aplikasi, tidak berhasil padahal semua step sudah diikuti dengan benar. Ternyata setelah di cek lagi ada satu penulisan yang salah pada file Api.php yaitu “publick” yang seharusnya adalah “public”.
+![32](https://user-images.githubusercontent.com/62318423/88626640-25434b00-d0d5-11ea-82a8-1cc8db1e963d.png)
 
 34. Kemudian kita run programnya dan hasilnya sebagai berikut, dimana data yang tampil sama dengan data yang terdapat dalam database dbbukualamat.
+![33](https://user-images.githubusercontent.com/62318423/88626645-28d6d200-d0d5-11ea-99e1-0028b173714c.png)
 
 Dan ini adalah isi dari dbbukualamat.
+![33b](https://user-images.githubusercontent.com/62318423/88626652-2aa09580-d0d5-11ea-9d02-708f9b5a348f.png)
+
 ***
